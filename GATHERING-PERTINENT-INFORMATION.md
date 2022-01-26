@@ -15,4 +15,5 @@ An electric motor powered hopper is used to channel balls into the landing area.
 
 During this process the wheels squeeze the balls and put them under intense pressure, thus forcing them into a circular tube which leads to a small opening. This soft, rubbery circular area is called a detent. When the ball is lodged in the detent it creates an airtight seal at the end of the tube. Simultaneously, a plastic flap falls over the entrance which causes pressure to mount.
 
-![WhatsApp Image 2022-01-26 at 7 35 26 PM](https://user-images.githubusercontent.com/97434907/151207843-1125c11f-c761-4913-83c7-9cad41100b3b.jpeg)
+ 1.![WhatsApp Image 2022-01-26 at 7 35 26 PM](https://user-images.githubusercontent.com/97434907/151207843-1125c11f-c761-4913-83c7-9cad41100b3b.jpeg)
+2.![WhatsApp Image 2022-01-26 at 7 35 29 PM](https://user-images.githubusercontent.com/97434907/151208504-37b3083a-5f9b-4eac-9855-a8c8963a4fb6.jpeg)
